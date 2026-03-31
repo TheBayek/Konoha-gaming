@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Dodge</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="neon-dodge.css">
+</head>
+<body>
+    <div id="ui-layer">
+        <div id="score-display">Score: <span id="score">0</span></div>
+        <div id="start-screen" class="glass-panel">
+            <h1>Neon Dodge</h1>
+            <p>Esquivez les blocs rouges !</p>
+            <p class="controls">Utilisez les flèches du clavier, ZQSD/WASD, la souris, l'écran tactile ou <strong>une manette</strong> pour bouger.</p>
+            <button id="start-btn">Jouer</button>
+        </div>
+        <div id="game-over-screen" class="glass-panel hidden">
+            <h1>Game Over</h1>
+            <p>Score final: <span id="final-score">0</span></p>
+            <button id="restart-btn">Rejouer</button>
+        </div>
+    </div>
+    <canvas id="game-canvas"></canvas>
+    <script src="neon-dodge.js"></script>
+</body>
+</html>
